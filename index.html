@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>L’Oréal Routine Builder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <h1>L’Oréal Routine Builder</h1>
+    <p class="sub">Browse products, select your favorites, and let AI build your routine.</p>
+
+    <div class="toolbar">
+      <label class="field">
+        <span>Category</span>
+        <select id="categoryFilter">
+          <option value="all">All</option>
+          <option value="skincare">Skincare</option>
+          <option value="haircare">Haircare</option>
+          <option value="makeup">Makeup</option>
+          <option value="fragrance">Fragrance</option>
+          <option value="body">Body</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Search</span>
+        <input id="productSearch" type="search" placeholder="Search by name or keyword…" />
+      </label>
+
+      <button id="rtlToggle" class="ghost" title="Toggle right-to-left layout">RTL</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="left">
+      <h2 class="section-title">Products</h2>
+      <div id="productGrid" class="grid" aria-live="polite"></div>
+
+      <dialog id="descModal">
+        <article>
+          <header>
+            <h3 id="modalTitle">Product</h3>
+            <button id="modalClose" aria-label="Close">✕</button>
+          </header>
+          <div id="modalBody"></div>
+        </article>
+      </dialog>
+    </section>
+
+    <section class="right">
+      <h2 class="section-title">Selected Products</h2>
+      <div id="selectedList" class="selected"></div>
+      <div class="selected-actions">
+        <button id="clearSelected" class="ghost">Clear All</button>
+        <button id="generateBtn" class="primary">Generate Routine</button>
+      </div>
+
+      <h2 class="section-title">About Your Routine</h2>
+      <div id="chatWindow" class="chat" aria-live="polite"></div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" type="text" placeholder="Ask a follow-up question…" autocomplete="off" />
+        <button class="primary" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="#" rel="nofollow">Privacy</a> ·
+    <a href="#" rel="nofollow">Terms</a> ·
+    <a href="#" rel="nofollow">Contact</a>
+  </footer>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>

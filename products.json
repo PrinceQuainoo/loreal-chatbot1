@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cv-cleanser",
+    "brand": "CeraVe",
+    "name": "Hydrating Facial Cleanser",
+    "category": "skincare",
+    "description": "Gentle cleanser with ceramides and hyaluronic acid for normal to dry skin.",
+    "image": "",
+    "link": "https://www.cerave.com/skincare/facial-cleansers/hydrating-facial-cleanser"
+  },
+  {
+    "id": "lp-serum",
+    "brand": "L\u2019Or\u00e9al Paris",
+    "name": "Revitalift 1.5% Pure Hyaluronic Acid Serum",
+    "category": "skincare",
+    "description": "Hydrating serum to plump skin and improve the look of fine lines.",
+    "image": "",
+    "link": "https://www.lorealparisusa.com/product/revitalift-15-pure-hyaluronic-acid-serum"
+  },
+  {
+    "id": "gar-micellar",
+    "brand": "Garnier",
+    "name": "Micellar Cleansing Water",
+    "category": "skincare",
+    "description": "No-rinse cleanser and makeup remover for face, lips, and eyes.",
+    "image": "",
+    "link": "https://www.garnierusa.com/micellar-cleansing-water"
+  },
+  {
+    "id": "lan-uv",
+    "brand": "Lanc\u00f4me",
+    "name": "UV Expert Aquagel Defense SPF 50",
+    "category": "skincare",
+    "description": "Broad-spectrum SPF 50 sunscreen with lightweight gel texture.",
+    "image": "",
+    "link": "https://www.lancome-usa.com/skincare/sunscreen/uv-expert-aquagel-defense-50"
+  },
+  {
+    "id": "lp-mascara",
+    "brand": "L\u2019Or\u00e9al Paris",
+    "name": "Voluminous Original Mascara",
+    "category": "makeup",
+    "description": "Iconic mascara for full, bold lashes.",
+    "image": "",
+    "link": "https://www.lorealparisusa.com/makeup/eye/mascara/voluminous-original-mascara"
+  },
+  {
+    "id": "rg-grow-strong",
+    "brand": "Garnier Fructis",
+    "name": "Grow Strong Shampoo",
+    "category": "haircare",
+    "description": "Strengthening shampoo with active fruit proteins.",
+    "image": "",
+    "link": "https://www.garnierusa.com/about-our-brands/fructis"
+  }
+]
